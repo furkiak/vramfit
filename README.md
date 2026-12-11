@@ -28,7 +28,7 @@ llama3.3:70b       Q4_K_M     39.9  2.5  43.0 GB  GPU + RAM (33% GPU)
 pipx install git+https://github.com/furkiak/vramfit
 ```
 
-or `pip install .` from a clone. Python 3.9+.
+or `pip install .` from a clone. Python 3.10+.
 
 ## Usage
 
