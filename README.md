@@ -47,8 +47,8 @@ vramfit --json                   # for scripts
 $ vramfit qwen2.5-coder:7b -c 32k --vram 8
 quant   weights   kv    total  max ctx on GPU
 Q4_K_M      4.3  1.8   6.7 GB          32,768  fits on GPU
-Q5_K_M      5.0  1.8   7.4 GB          17,408  GPU + RAM (97% GPU)
-Q8_0        7.5  1.8   9.9 GB               -  GPU + RAM (67% GPU)
+Q5_K_M      5.0  1.8   7.4 GB          31,744  GPU + RAM (99% GPU)
+Q8_0        7.5  1.8   9.9 GB               -  GPU + RAM (73% GPU)
 
 Best quality that fits fully on the GPU: Q4_K_M
 ```
